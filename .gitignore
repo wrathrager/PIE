@@ -1,0 +1,27 @@
+# Python
+.venv/
+.venv313/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ML/data artifacts
+ml/artifacts/
+ml/data/*.csv
+
+# Env files
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
